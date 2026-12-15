@@ -1,0 +1,5 @@
+# dsh-tariff-panel bundle patch
+# 把「峰谷价目」面板挂进 profile 的配置树（重启后由 bundles 列表正常装配）。
+- insert:
+    - id: dsh-tariff-panel
+      name: dsh-tariff-panel

@@ -1,0 +1,62 @@
+{
+  "name": "dsh-tariff-panel",
+  "version": "0.2.1",
+  "description": "DSH 页内浮动面板：DeepSeek 每日峰谷时段、实时价目与成本估算",
+  "type": "module",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "assets",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/test-node.mjs && node test/anim-test.mjs"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh",
+    "deepseek",
+    "tariff",
+    "pricing",
+    "panel",
+    "ui"
+  ],
+  "author": "YangHao1103",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YangHao1103/dsh-tariff-panel.git"
+  },
+  "homepage": "https://github.com/YangHao1103/dsh-tariff-panel#readme",
+  "bugs": {
+    "url": "https://github.com/YangHao1103/dsh-tariff-panel/issues"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "devDependencies": {
+    "jsdom": "^31.0.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-slots"
+      ],
+      "platform": "web"
+    }
+  }
+}
